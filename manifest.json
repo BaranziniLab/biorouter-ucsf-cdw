@@ -2,7 +2,7 @@
   "name": "cdwagent",
   "display_name": "CDWAgent",
   "description": "Read-only MCP access to UCSF Epic Caboodle Clinical Data Warehouse.",
-  "version": "0.7.2",
+  "version": "0.7.3",
   "entry_point": "cdwagent",
   "repository": "https://github.com/BaranziniLab/biorouter-ucsf-cdw",
   "tools_count": 28,
